@@ -1,6 +1,95 @@
 {
   "reports": [
     {
+      "date": "2026-12-01",
+      "window": "2026-11-30 至 2026-12-01（Asia/Shanghai）",
+      "file": "literature_tracking_2026-12-01.html",
+      "total": 8,
+      "sources": {
+        "OpenAlex": 1,
+        "SSRN/Crossref": 1,
+        "UTD24 正式发表/OpenAlex": 1,
+        "arXiv": 5
+      },
+      "types": {
+        "数据中心能源、碳与跨时段转移": 3,
+        "容量、云资源与服务运营": 1,
+        "LLM 推理排队与调度": 1,
+        "Token 定价、订阅与额度套餐": 2,
+        "平台经济、市场设计与竞争": 1
+      },
+      "statuses": {
+        "直接 LLM 服务研究": 7,
+        "高质量服务运营机制桥接": 1
+      },
+      "papers": [
+        {
+          "date": "2026-12-01",
+          "file": "literature_tracking_2026-12-01.html",
+          "id": "paper-b50510d34b",
+          "title": "在大型语言模型中自然语言选择对能源消耗的影响的分析",
+          "original_title": "Analysis of the impact of natural language selection in large language models on energy consumption",
+          "authors": "Tomasz Szymczyk / Marcin Badurowicz / Janusz Kozak"
+        },
+        {
+          "date": "2026-12-01",
+          "file": "literature_tracking_2026-12-01.html",
+          "id": "paper-683dd6a9a9",
+          "title": "绿色代码还是昂贵代码?评估反复基于LLM的代码优化的能源成本",
+          "original_title": "Green Code or Costly Code? Evaluating the Energy Costs of Iterative LLM-Based Code Optimizations",
+          "authors": "Sadra Emami / Benjamin Weigell / Mohammad Reza Mousavi / Gunel Jahangirova / Hugo Araujo / Bernhard Bauer"
+        },
+        {
+          "date": "2026-12-01",
+          "file": "literature_tracking_2026-12-01.html",
+          "id": "paper-133e03604f",
+          "title": "转向一个统一的MoE理论:变化推理,透和直角性",
+          "original_title": "Towards a Unified Theory of MoE: Variational Inference, Entropy, and Orthogonality",
+          "authors": "Ye Su / Yong Liu"
+        },
+        {
+          "date": "2026-12-01",
+          "file": "literature_tracking_2026-12-01.html",
+          "id": "paper-a21e45a3a7",
+          "title": "移动FineTuner:在现实世界中嵌入式人工智能应用程序中的在设备上LLM精细调节的移动原生框架",
+          "original_title": "MobileFineTuner: A Mobile-Native Framework for On-Device LLM Fine-Tuning in Real-World Embedded AI Applications",
+          "authors": "Jiaxiang Geng / Lunyu Zhao / Yiyi Lu / Bing Luo"
+        },
+        {
+          "date": "2026-12-01",
+          "file": "literature_tracking_2026-12-01.html",
+          "id": "paper-851bdb6970",
+          "title": "寻找机器规范性:向大型语言模型研究规范性方法",
+          "original_title": "In Search of Machine Normativity: Towards an Approach to Study Normativity in Large Language Models",
+          "authors": "Stavros Anangou / Christoph Salge"
+        },
+        {
+          "date": "2026-12-01",
+          "file": "literature_tracking_2026-12-01.html",
+          "id": "paper-eba2e7d094",
+          "title": "物理体验:在线平台上优化,定制和定价合同策略",
+          "original_title": "“Phygital” Experiences: Optimization, Tailoring, and Pricing Contract Strategies on Online Platforms",
+          "authors": "Hongseok Jang / Kyung Sung Jung / Young Kwark"
+        },
+        {
+          "date": "2026-12-01",
+          "file": "literature_tracking_2026-12-01.html",
+          "id": "paper-b7310ff396",
+          "title": "超越机器理解:在人工智能媒介的认识实践中证明人类知识",
+          "original_title": "Beyond Machine Understanding: Justifying Human Knowledge in AI-Mediated Epistemic Practices",
+          "authors": "Silvio Andrae"
+        },
+        {
+          "date": "2026-12-01",
+          "file": "literature_tracking_2026-12-01.html",
+          "id": "paper-fc7c1eb426",
+          "title": "通过在CPU--GPU平台进行设计空间探索来对大型语言模型的能源消耗进行特征",
+          "original_title": "Characterizing Energy Consumption in Large Language Models through Design Space Exploration on CPU--GPU Platforms for AI Infrastructure Co-Design",
+          "authors": "Angel Phillips-Ortega / Luis G. Leon-Vega / Niccolo Tosato"
+        }
+      ]
+    },
+    {
       "date": "2026-11-30",
       "window": "2026-11-29 至 2026-11-30（Asia/Shanghai）",
       "file": "literature_tracking_2026-11-30.html",
