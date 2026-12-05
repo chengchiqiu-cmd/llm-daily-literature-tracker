@@ -1,6 +1,64 @@
 {
   "reports": [
     {
+      "date": "2026-12-05",
+      "window": "2026-12-04 至 2026-12-05（Asia/Shanghai）",
+      "file": "literature_tracking_2026-12-05.html",
+      "total": 5,
+      "sources": {
+        "SSRN/Crossref": 5
+      },
+      "types": {
+        "Token 定价、订阅与额度套餐": 2,
+        "平台经济、市场设计与竞争": 3
+      },
+      "statuses": {
+        "直接 LLM 服务研究": 5
+      },
+      "papers": [
+        {
+          "date": "2026-12-05",
+          "file": "literature_tracking_2026-12-05.html",
+          "id": "paper-531a7f3759",
+          "title": "在保险领域的生成人工智能:证据缺陷和监督的阶段性框架",
+          "original_title": "Generative AI in Insurance: Evidence Gaps and a Stage-Based Framework for Supervision",
+          "authors": "Yeshwanth Vepachadu"
+        },
+        {
+          "date": "2026-12-05",
+          "file": "literature_tracking_2026-12-05.html",
+          "id": "paper-19e67a688f",
+          "title": "人工智能将多少降低通货膨胀?美国,欧洲和日本的封闭形式框架",
+          "original_title": "How Much Will AI Lower Inflation? A Closed-Form Framework for the United States, Europe and Japan",
+          "authors": "Benjamin Verschuere / Angus Cameron"
+        },
+        {
+          "date": "2026-12-05",
+          "file": "literature_tracking_2026-12-05.html",
+          "id": "paper-e99160b92b",
+          "title": "故意不完整:人工智能,注意力短缺和教科书的分离",
+          "original_title": "Deliberate Incompleteness: AI, Attention Scarcity, and the Unbundling of the Textbook",
+          "authors": "Fabrice Mazerolle"
+        },
+        {
+          "date": "2026-12-05",
+          "file": "literature_tracking_2026-12-05.html",
+          "id": "paper-f248cd0206",
+          "title": "竞争对手进步的价格:人工智能订阅中共享使用权",
+          "original_title": "The Price of a Rival's Progress: Shared Usage Allowances in AI Subscriptions",
+          "authors": "Weikang Zhang"
+        },
+        {
+          "date": "2026-12-05",
+          "file": "literature_tracking_2026-12-05.html",
+          "id": "paper-30f4164585",
+          "title": "当企业用人工智能取代工人时",
+          "original_title": "When firms replace workers with AI",
+          "authors": "Qasim Shah"
+        }
+      ]
+    },
+    {
       "date": "2026-12-04",
       "window": "2026-12-03 至 2026-12-04（Asia/Shanghai）",
       "file": "literature_tracking_2026-12-04.html",
