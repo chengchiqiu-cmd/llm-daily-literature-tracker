@@ -1,6 +1,84 @@
 {
   "reports": [
     {
+      "date": "2026-12-09",
+      "window": "2026-12-08 至 2026-12-09（Asia/Shanghai）",
+      "file": "literature_tracking_2026-12-09.html",
+      "total": 7,
+      "sources": {
+        "SSRN/Crossref": 1,
+        "arXiv": 6
+      },
+      "types": {
+        "优先权、SLO 与差异化服务": 1,
+        "LLM 推理排队与调度": 3,
+        "Token 定价、订阅与额度套餐": 1,
+        "容量、云资源与服务运营": 1,
+        "平台经济、市场设计与竞争": 1
+      },
+      "statuses": {
+        "直接 LLM 服务研究": 7
+      },
+      "papers": [
+        {
+          "date": "2026-12-09",
+          "file": "literature_tracking_2026-12-09.html",
+          "id": "paper-16aead055d",
+          "title": "dLLMSlice:弹性SM分区和防层刷新用于扩散的LLM服务",
+          "original_title": "dLLMSlice: Elastic SM Partitioning and Layer-Preemptible Refresh for Diffusion LLM Serving",
+          "authors": "Mona Moghadampanah / Adib Rezaei Shahmirzadi / Farhana Amin / Dimitrios S. Nikolopoulos"
+        },
+        {
+          "date": "2026-12-09",
+          "file": "literature_tracking_2026-12-09.html",
+          "id": "paper-52c1561271",
+          "title": "在统一内存平台上制定截止日期和新鲜度知情的LLM计划",
+          "original_title": "EdgePace: Deadline- and Freshness-Aware LLM Scheduling on Unified-Memory Platforms",
+          "authors": "Teng Mei / Chengxuan Pei / Weijun Wang / Jie Wu / Marco Canini / Yunming Xiao"
+        },
+        {
+          "date": "2026-12-09",
+          "file": "literature_tracking_2026-12-09.html",
+          "id": "paper-f036fb72c1",
+          "title": "HetRL:对异性加速器和网络的LLM有效增强学习",
+          "original_title": "HetRL: Efficient Reinforcement Learning for LLMs across Heterogeneous Accelerators and Networks",
+          "authors": "Yongjun He / Zhenkun Cai / Shuai Zhang / Boran Han / Xiyuan Zhang / Jiading Gai / Haozheng Fan / Yida Wang / Youngsuk Park / Bernie Wang / Huzefa Rangwala / George Karypis"
+        },
+        {
+          "date": "2026-12-09",
+          "file": "literature_tracking_2026-12-09.html",
+          "id": "paper-1861bdaa62",
+          "title": "通过有限机构重新考虑基于LLM的网络脆弱性扫描",
+          "original_title": "Rethinking LLM-based Web Vulnerability Scanning with Bounded Agency",
+          "authors": "Gianluca De Stefano / Aleksei Stafeev / Prerak Mittal / Tim Recktenwald / Davide Bombelli / Andrea Lanzi / Giancarlo Pellegrino"
+        },
+        {
+          "date": "2026-12-09",
+          "file": "literature_tracking_2026-12-09.html",
+          "id": "paper-3cb2d100cb",
+          "title": "从手到算法:思维与行为的分离和从物理劳动到人工智能的经济价值迁移",
+          "original_title": "From Hand to Algorithm: The Separation of Thinking and Doing and the Migration of Economic Value from Physical Labor to AI Contents",
+          "authors": "Abdur Raquib Sami"
+        },
+        {
+          "date": "2026-12-09",
+          "file": "literature_tracking_2026-12-09.html",
+          "id": "paper-9506a1c695",
+          "title": "认证:在独立实施中进行比特认同LLM推理的认证轮",
+          "original_title": "Certunda: Certified Rounding for Bit-Identical LLM Inference Across Independent Implementations",
+          "authors": "Yunqi Zhang / Vassil Dimitrov / Shaileshh Bojja Venkatakrishnan / Shayan Hamidi Dehshali"
+        },
+        {
+          "date": "2026-12-09",
+          "file": "literature_tracking_2026-12-09.html",
+          "id": "paper-08924a0ba3",
+          "title": "在价格上是真实的,以词语为基础:为LLM广告提供证据的文本拍卖",
+          "original_title": "Truthful in Price, Grounded in Words: Proof-Carrying Context Auctions for LLM Advertising",
+          "authors": "Arden Vale / Mira Hollis"
+        }
+      ]
+    },
+    {
       "date": "2026-12-08",
       "window": "2026-12-07 至 2026-12-08（Asia/Shanghai）",
       "file": "literature_tracking_2026-12-08.html",
