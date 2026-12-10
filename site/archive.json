@@ -1,6 +1,123 @@
 {
   "reports": [
     {
+      "date": "2026-12-10",
+      "window": "2026-12-09 至 2026-12-10（Asia/Shanghai）",
+      "file": "literature_tracking_2026-12-10.html",
+      "total": 12,
+      "sources": {
+        "SSRN/Crossref": 2,
+        "arXiv": 10
+      },
+      "types": {
+        "Token 定价、订阅与额度套餐": 2,
+        "优先权、SLO 与差异化服务": 3,
+        "LLM 推理排队与调度": 6,
+        "数据中心能源、碳与跨时段转移": 1
+      },
+      "statuses": {
+        "直接 LLM 服务研究": 12
+      },
+      "papers": [
+        {
+          "date": "2026-12-10",
+          "file": "literature_tracking_2026-12-10.html",
+          "id": "paper-3786bd0e6a",
+          "title": "公司是否会采用LLM定价代理人?算法-选择平衡,惩罚测试和有限视野游戏",
+          "original_title": "Would Firms Adopt LLM Pricing Agents? Algorithm-Choice Equilibria, Punishment Tests and Finite-Horizon Play",
+          "authors": "Martin Bichler / Philip Hierhager / Kassian Köck / Fabian Pieroth"
+        },
+        {
+          "date": "2026-12-10",
+          "file": "literature_tracking_2026-12-10.html",
+          "id": "paper-22c2741cf9",
+          "title": "让每一个代理程序都快速使用程序知情的KV重复使用",
+          "original_title": "Tandem: Keeping Every Agent Program Fast with Program-Aware KV Reuse",
+          "authors": "Karthik Namboori / Agrim Bari / Dhruv Deshmukh / Anjaly Parayil / Ankur Mallick / Sam Jacobs / Spyros Mastorakis / Renee St. Amant / Victor Rühle / Saravan Rajmohan"
+        },
+        {
+          "date": "2026-12-10",
+          "file": "literature_tracking_2026-12-10.html",
+          "id": "paper-454ae4e0ee",
+          "title": "合作共进的公平性:所有权,秩序和分享",
+          "original_title": "Fairness in Cooperative Coevolution: Ownership, Order, and Share",
+          "authors": "Shengchang Li / Hao Dai / Peilan Xu"
+        },
+        {
+          "date": "2026-12-10",
+          "file": "literature_tracking_2026-12-10.html",
+          "id": "paper-c85bbb4dab",
+          "title": "MosaicKV:使用动态二维KV缓存压缩的长文本LLM服务",
+          "original_title": "MosaicKV: Serving Long-Context LLMs with Dynamic Two-D KV Cache Compression",
+          "authors": "Sheng Qiang / Ruiwei Chen / Yinpeng Wu / Jinyu Gu / Zhichao Hua / Yubin Xia / Binyu Zang / Haibo Chen"
+        },
+        {
+          "date": "2026-12-10",
+          "file": "literature_tracking_2026-12-10.html",
+          "id": "paper-4815d158e0",
+          "title": "两个鸟,一个通行:统一的预填和解码路由用于PD-分类的LLM服务",
+          "original_title": "Two Birds, One Pass: Unified Prefill and Decode Routing for PD-Disaggregated LLM Serving",
+          "authors": "Tiancheng Zhang / Yunfeng Zhao / Cheng Zhang / Xiaofei Wang"
+        },
+        {
+          "date": "2026-12-10",
+          "file": "literature_tracking_2026-12-10.html",
+          "id": "paper-e934d44c74",
+          "title": "模特:对混合并行基础模型培训的时间表通信-计算重叠",
+          "original_title": "DModel: Scheduling Communication-Computation Overlap for Hybrid-Parallel Foundation Model Training",
+          "authors": "Zhixin Wang / Junwei Chen / Lantian Zhang / Hanning Wang / Zhaocheng Li / Yaling Liang / Shun Ye / Ruihang Zhang / Tianyi Zhou / Kang Yu / Xiaohe Hu / Siyuan Feng"
+        },
+        {
+          "date": "2026-12-10",
+          "file": "literature_tracking_2026-12-10.html",
+          "id": "paper-36b095854e",
+          "title": "通过大型语言模型进行实时通信的基于规则的带宽估计",
+          "original_title": "NetGenie: Revisit Rule-based Bandwidth Estimation for Real-time Communications via Large Language Models",
+          "authors": "Minghao Xiao / Wenxue Cheng / Ka Ho Mai / Zhixiong Niu / Rui Gao / Ran Shu / Peng Cheng / Yongqiang Xiong"
+        },
+        {
+          "date": "2026-12-10",
+          "file": "literature_tracking_2026-12-10.html",
+          "id": "paper-619c1330ff",
+          "title": "滚动KV缓存,以有效地传输时间系列基础模型",
+          "original_title": "Rolling KV Caches for Efficient Streaming Inference of Time-Series Foundation Models",
+          "authors": "Xiaojian Zhang / Shaoxu Song / Jianmin Wang"
+        },
+        {
+          "date": "2026-12-10",
+          "file": "literature_tracking_2026-12-10.html",
+          "id": "paper-9da923751b",
+          "title": "赛托:将SOP转化为单职工工作顺序",
+          "original_title": "SATO: A Scheduling Harness for Turning SOPs into Single-Worker Work Orders",
+          "authors": "Yanfei Zhang / Tong Zhu / Changhui Lv / Zehua Lu / Jiaqi Shen / Yuming Lu / Ze-Hua Guo"
+        },
+        {
+          "date": "2026-12-10",
+          "file": "literature_tracking_2026-12-10.html",
+          "id": "paper-7ec3877e52",
+          "title": "多模式LLM对前就业认知能力测试的威胁:模型的欺骗可行性,答案到达时间和理性追踪访问",
+          "original_title": "The Multimodal LLM Threat to Pre-employment Cognitive Ability Testing: Cheating Viability by Model, Answer Arrival Time, and Reasoning-trace Access",
+          "authors": "Justin R. Feeney / Chet Robie / Matt I. Brown / Kristin Delgado / Baila Glogauer / Michael A. Grossenbacher / Kimberly Silva"
+        },
+        {
+          "date": "2026-12-10",
+          "file": "literature_tracking_2026-12-10.html",
+          "id": "paper-d98fe378da",
+          "title": "不值得努力:创造性人工智能和努力在合作工作中的空白",
+          "original_title": "Not Worth the Effort: Generative AI and Effort Opacity in Collaborative Work",
+          "authors": "Sahiba Chopra"
+        },
+        {
+          "date": "2026-12-10",
+          "file": "literature_tracking_2026-12-10.html",
+          "id": "paper-0c755ed1b9",
+          "title": "FR-FP4:为LLM设计一个抗错的FP4定量化",
+          "original_title": "FR-FP4: Designing a Fault-Resilient FP4 Quantization for LLMs",
+          "authors": "Swastik Bhattacharya / Dipali Jain / Amisha Srivastava / Shamik Kundu / Sanjay Das / Samit Shahnawaz Miftah / Arnab Raha / Kanad Basu"
+        }
+      ]
+    },
+    {
       "date": "2026-12-09",
       "window": "2026-12-08 至 2026-12-09（Asia/Shanghai）",
       "file": "literature_tracking_2026-12-09.html",
