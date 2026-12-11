@@ -1,6 +1,215 @@
 {
   "reports": [
     {
+      "date": "2026-12-11",
+      "window": "2026-12-10 至 2026-12-11（Asia/Shanghai）",
+      "file": "literature_tracking_2026-12-11.html",
+      "total": 23,
+      "sources": {
+        "OpenAlex": 1,
+        "SSRN/Crossref": 8,
+        "UTD24 正式发表/OpenAlex": 3,
+        "arXiv": 11
+      },
+      "types": {
+        "LLM 推理排队与调度": 8,
+        "优先权、SLO 与差异化服务": 4,
+        "Token 定价、订阅与额度套餐": 5,
+        "容量、云资源与服务运营": 3,
+        "平台经济、市场设计与竞争": 3
+      },
+      "statuses": {
+        "直接 LLM 服务研究": 21,
+        "高质量服务运营机制桥接": 2
+      },
+      "papers": [
+        {
+          "date": "2026-12-11",
+          "file": "literature_tracking_2026-12-11.html",
+          "id": "paper-1f92f6ca19",
+          "title": "在无线边缘网络中协作LLM推广的联合KV缓存计划和资源分配",
+          "original_title": "Joint KV Cache Scheduling and Resource Allocation for Collaborative LLM Inference in Wireless Edge Networks",
+          "authors": "Zeshen Li / Fangming Zhao / Zihan Chen / Yanli Yuan / Chao Xu / Jihong Park / Tony Q. S. Quek / Howard H. Yang"
+        },
+        {
+          "date": "2026-12-11",
+          "file": "literature_tracking_2026-12-11.html",
+          "id": "paper-235bfa3541",
+          "title": "统一:Elastic LLM服务的SLO驱动带宽规划",
+          "original_title": "Unison: SLO-Driven Bandwidth Scheduling for Elastic LLM Serving",
+          "authors": "Junjie Chen / Yang Li / Huijun Shen / Hongyu Wang / Xiaoqian Liu / Anqi Shen / Bang Li / Jianfeng Tan / Guo Chen"
+        },
+        {
+          "date": "2026-12-11",
+          "file": "literature_tracking_2026-12-11.html",
+          "id": "paper-4cae772d73",
+          "title": "复制:有效的LLM服务系统利用请求依赖性和重复利用机会来指导安排和缓存",
+          "original_title": "RePrism: An Efficient LLM Serving System Exploiting Request Dependencies and Reuse Opportunities to Guide Scheduling and Caching",
+          "authors": "Xijiang Shen / Aoli Zhu / Yanbo Tan / Xiyuan Hu / Huailiang Tan"
+        },
+        {
+          "date": "2026-12-11",
+          "file": "literature_tracking_2026-12-11.html",
+          "id": "paper-4d2df530cd",
+          "title": "代币导向对象符号 (TOON) 与 JSON:生成人工智能管道中的代币效率和推理成本优化比较研究",
+          "original_title": "Token-Oriented Object Notation (TOON) vs JSON: A Comparative Study of Token Efficiency and Inference Cost Optimization in Generative AI Pipelines",
+          "authors": "Tushar Kumar Shah / Balarama Krishnan Tanjore / Ajaykumar Kota / Suresh Babu Bastipati"
+        },
+        {
+          "date": "2026-12-11",
+          "file": "literature_tracking_2026-12-11.html",
+          "id": "paper-dfe367f36d",
+          "title": "当人工智能首先倾听时:危机三和心理健康辅助线的情感支持",
+          "original_title": "When AI Listens First: Crisis Triage and Emotional Support in Mental Health Helplines",
+          "authors": "Xiaoquan Gao / Yanhan Savannah Tang"
+        },
+        {
+          "date": "2026-12-11",
+          "file": "literature_tracking_2026-12-11.html",
+          "id": "paper-bd93fac5a8",
+          "title": "截止日期知情的LLM辅助任务卸载多接入边缘计算",
+          "original_title": "Deadline-Aware LLM-Assisted Task Offloading for Multi-access Edge Computing",
+          "authors": "Danial Shafaie / Masoud Sadeghian / Lazaros Liatsas / Angelos Antonopoulos / Mario Garcıa-Lozano / Elli Kartsakli"
+        },
+        {
+          "date": "2026-12-11",
+          "file": "literature_tracking_2026-12-11.html",
+          "id": "paper-5fa0846d2e",
+          "title": "在单个GPU上进行容量密集的LLM推理的高带宽闪存的延迟耐受性集成",
+          "original_title": "Latency Tolerant Integration of High-Bandwidth Flash for Capacity-Intensive LLM Inference on a Single GPU",
+          "authors": "Hakam Atassi / Noa Zilberman / Amro Awad"
+        },
+        {
+          "date": "2026-12-11",
+          "file": "literature_tracking_2026-12-11.html",
+          "id": "paper-1e1cc37c1f",
+          "title": "阿里亚:基于规则的多模式人工智能代理,用于统一任务自动化的LLM意图分类",
+          "original_title": "ARIA: A Rule-Based Multimodal AI Agent Using LLM Intent Classification for Unified Task Automation",
+          "authors": "Bandela Nihas Reddy / Prashant Upadhyay / Shaik Sohail / Thodeti Suraj Reddy / Manish Chhabra / Dr. Gagandeep Arora"
+        },
+        {
+          "date": "2026-12-11",
+          "file": "literature_tracking_2026-12-11.html",
+          "id": "paper-9c3138fb39",
+          "title": "DARIC:一个位置独立的KV缓存重复使用系统",
+          "original_title": "DARIC: A Position-Independent KV Cache Reuse System with Distribution-Aware Recomputation",
+          "authors": "Weikang Wang / Haiyang Liu / Xin Zhou / Jun Liu / Weifeng Zhang"
+        },
+        {
+          "date": "2026-12-11",
+          "file": "literature_tracking_2026-12-11.html",
+          "id": "paper-a9e8bd3a90",
+          "title": "在线生成的非站式扰动性搜索的超级神经统计,使用大型语言模型",
+          "original_title": "Online Generative Hyper-Heuristics for Non-Stationary Perturbative Search Using Large Language Models",
+          "authors": "Guidong Lu / Xuanbai Ren / Xiangxiang Zeng / Yiping Liu"
+        },
+        {
+          "date": "2026-12-11",
+          "file": "literature_tracking_2026-12-11.html",
+          "id": "paper-bb74fd65a4",
+          "title": "改造:以模式和劳动负载驱动的跨销售集群重新配置,以实现成本效益高的LLM服务",
+          "original_title": "Refit: Model- and Workload-Driven Reconfiguration of Cross-Vendor Clusters for Cost-Efficient LLM Serving",
+          "authors": "Youhe Jiang / Ziming Mao / Jiayi Nie / Zeyu Cao / Taiyi Wang / Haoran Wu / Hanzhang Shen / Rika Antonova / Robert Mullins / Yi Xu / Binhang Yuan / Fangcheng Fu / Aakanksha Chowdhery / Adnan Aziz / Ion Stoica / Eiko Yoneki"
+        },
+        {
+          "date": "2026-12-11",
+          "file": "literature_tracking_2026-12-11.html",
+          "id": "paper-9d3ebd1ad8",
+          "title": "密谋是一场游戏:LLM代理卡特尔在第一天,没有被问到",
+          "original_title": "Collusion Is a Game: LLM Agent Cartels on Day One, Without Being Asked",
+          "authors": "Feng Wei"
+        },
+        {
+          "date": "2026-12-11",
+          "file": "literature_tracking_2026-12-11.html",
+          "id": "paper-e122617211",
+          "title": "在线零售业的动态竞争:客户与客户互动的影响",
+          "original_title": "Dynamic Competition in Online Retailing: Implications of Customer-to-Customer Interactions",
+          "authors": "Zheyu Jiang / Xin Geng / Nan Yang / Renyu Zhang"
+        },
+        {
+          "date": "2026-12-11",
+          "file": "literature_tracking_2026-12-11.html",
+          "id": "paper-5b61831684",
+          "title": "一起学习, 一起价格:算法竞争对手反应学习如何影响价格",
+          "original_title": "Learning Together, Pricing Together: How Algorithmic Rival-Response Learning Affects Prices",
+          "authors": "Xavier Lambin / Ibrahim Abada"
+        },
+        {
+          "date": "2026-12-11",
+          "file": "literature_tracking_2026-12-11.html",
+          "id": "paper-c853f50cbb",
+          "title": "大型语言模型中的前景偏见:风险资本估值的证据",
+          "original_title": "Look-Ahead Bias in Large Language Models: Evidence from Venture Capital Valuations",
+          "authors": "Jitesh Gurav"
+        },
+        {
+          "date": "2026-12-11",
+          "file": "literature_tracking_2026-12-11.html",
+          "id": "paper-417b0c90e1",
+          "title": "从多语言调查到向中国社会价值观引导的LLM",
+          "original_title": "Same Values, Different Languages? From Multilingual Probing to Steering LLMs Toward Chinese Social Values",
+          "authors": "Yuemei Xu / Kexin Xu / Jian Zhou / Haoyu Lu / Yequan Wang / Aishan Liu"
+        },
+        {
+          "date": "2026-12-11",
+          "file": "literature_tracking_2026-12-11.html",
+          "id": "paper-6d3a54a44b",
+          "title": "适应性内存增强的大型多元模型用于统一视频分类和理解",
+          "original_title": "Adaptive Memory-Augmented Large Multimodal Model for Unified Video Segmentation and Understanding",
+          "authors": "Jingfeng Gou / Zhengyuan Cao / Chengrui Lu / Jisheng Dang / Bimei Wang / Hong Peng / Jingwen Zhao / Bin Hu / Qi Tian / Tat-Seng Chua"
+        },
+        {
+          "date": "2026-12-11",
+          "file": "literature_tracking_2026-12-11.html",
+          "id": "paper-864fe9d939",
+          "title": "人工智能代理人能信任规则吗?",
+          "original_title": "Can AI Agents Be Trusted to Follow the Rules? A Mechanism Design Answer",
+          "authors": "Fernando Mori"
+        },
+        {
+          "date": "2026-12-11",
+          "file": "literature_tracking_2026-12-11.html",
+          "id": "paper-690a369d8c",
+          "title": "CGE+AI:利用可计算的一般平衡模型实现人工智能工作",
+          "original_title": "CGE+AI: Making Artificial Intelligence Work with a Computable General Equilibrium Model",
+          "authors": "Roberto Roson / Martina Sartori"
+        },
+        {
+          "date": "2026-12-11",
+          "file": "literature_tracking_2026-12-11.html",
+          "id": "paper-a4c1df6ceb",
+          "title": "人工智能建议,代码决定:印度银行,NBFC和金融科技中生成和代理人工智能的主权控制架构",
+          "original_title": "AI Advises, Code Decides: A Sovereign Control Architecture for Generative and Agentic AI in Indian Banks, NBFCs and Fintechs",
+          "authors": "Shrestha Chauhan"
+        },
+        {
+          "date": "2026-12-11",
+          "file": "literature_tracking_2026-12-11.html",
+          "id": "paper-a978f6a114",
+          "title": "在线库存平衡与库存冲击的稳定性",
+          "original_title": "Robustness of Online Inventory Balancing to Inventory Shocks",
+          "authors": "Yiding Feng / Rad Niazadeh / Amin Saberi"
+        },
+        {
+          "date": "2026-12-11",
+          "file": "literature_tracking_2026-12-11.html",
+          "id": "paper-86239d01e2",
+          "title": "多轮流LLM推理的路由和缓存:理论和实施",
+          "original_title": "Routing and Cache Retention for Multi-Turn LLM Inference: Theory and Implementation",
+          "authors": "Sentao Miao / Tianjiao Nie / Yuan Zhou / Song Yuan / Yuanwei Lu / Yibo Zhu"
+        },
+        {
+          "date": "2026-12-11",
+          "file": "literature_tracking_2026-12-11.html",
+          "id": "paper-6051ffdba9",
+          "title": "人工智能的代币学和商业价值:人工智能和人类劳动的平衡模型",
+          "original_title": "The Tokenomics and Business Value of AI: An Equilibrium Model of AI and Human Labor",
+          "authors": "Quanyan Zhu"
+        }
+      ]
+    },
+    {
       "date": "2026-12-10",
       "window": "2026-12-09 至 2026-12-10（Asia/Shanghai）",
       "file": "literature_tracking_2026-12-10.html",
