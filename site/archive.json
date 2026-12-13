@@ -1,6 +1,31 @@
 {
   "reports": [
     {
+      "date": "2026-12-13",
+      "window": "2026-12-12 至 2026-12-13（Asia/Shanghai）",
+      "file": "literature_tracking_2026-12-13.html",
+      "total": 1,
+      "sources": {
+        "UTD24 正式发表/OpenAlex": 1
+      },
+      "types": {
+        "Token 定价、订阅与额度套餐": 1
+      },
+      "statuses": {
+        "高质量服务运营机制桥接": 1
+      },
+      "papers": [
+        {
+          "date": "2026-12-13",
+          "file": "literature_tracking_2026-12-13.html",
+          "id": "paper-23dd10b1e7",
+          "title": "期权市场需求和定价核心",
+          "original_title": "Demand in the Option Market and the Pricing Kernel",
+          "authors": "Caio Ibsen Rodrigues De Almeida / Gustavo Freire"
+        }
+      ]
+    },
+    {
       "date": "2026-12-12",
       "window": "2026-12-11 至 2026-12-12（Asia/Shanghai）",
       "file": "literature_tracking_2026-12-12.html",
