@@ -1,6 +1,133 @@
 {
   "reports": [
     {
+      "date": "2026-12-15",
+      "window": "2026-12-14 至 2026-12-15（Asia/Shanghai）",
+      "file": "literature_tracking_2026-12-15.html",
+      "total": 13,
+      "sources": {
+        "SSRN/Crossref": 1,
+        "UTD24 正式发表/OpenAlex": 2,
+        "arXiv": 10
+      },
+      "types": {
+        "LLM 推理排队与调度": 8,
+        "优先权、SLO 与差异化服务": 1,
+        "容量、云资源与服务运营": 2,
+        "平台经济、市场设计与竞争": 2
+      },
+      "statuses": {
+        "直接 LLM 服务研究": 11,
+        "高质量服务运营机制桥接": 2
+      },
+      "papers": [
+        {
+          "date": "2026-12-15",
+          "file": "literature_tracking_2026-12-15.html",
+          "id": "paper-af8bcb2ec8",
+          "title": "在部署前计划:在LLM服务中模拟KV-Cache管理",
+          "original_title": "Plan Before You Deploy: Simulating KV-Cache Management in LLM Serving",
+          "authors": "Sheng Xiang / Zihe Wei / Longbin Lai / Dawei Cheng / Zhengping Qian / Ying Zhang"
+        },
+        {
+          "date": "2026-12-15",
+          "file": "literature_tracking_2026-12-15.html",
+          "id": "paper-9557825861",
+          "title": "ConServe:脱式预填解码功率管理作为高吞吐量LLM服务的负载适应性管弦仪",
+          "original_title": "ConServe: Decoupled Prefill-Decode Power Management as Load-Adaptive Orchestrator for High Throughput LLM Serving",
+          "authors": "Zhuopeng Wang / Minxian Xu / Yan Wang / Zhengkun Liu"
+        },
+        {
+          "date": "2026-12-15",
+          "file": "literature_tracking_2026-12-15.html",
+          "id": "paper-d85426c8c8",
+          "title": "ChronoServe:用于区块分散的大型语言模型的高吞吐量",
+          "original_title": "ChronoServe: High-Throughput Serving for Block-Diffusion Large Language Models",
+          "authors": "Yifan Sui / Hao Wang / Ziyuan Wang / Kaiqiang Xu / Jianxun Li / Kai Chen"
+        },
+        {
+          "date": "2026-12-15",
+          "file": "literature_tracking_2026-12-15.html",
+          "id": "paper-8963eb0577",
+          "title": "适应性规划管道多实例异步增强学习",
+          "original_title": "Adaptive Scheduling Pipeline for Multi-Instance Asynchronous Reinforcement Learning",
+          "authors": "Salah Chikhi / Luis Zuin / Entong Li / Li Zeng"
+        },
+        {
+          "date": "2026-12-15",
+          "file": "literature_tracking_2026-12-15.html",
+          "id": "paper-2b1ee4b0bc",
+          "title": "从存储存储到解码速度:LLM重量和KV缓存无损压缩",
+          "original_title": "From Memory Savings to Decoding Speedups: Lossless Compression of LLM Weights and KV Cache",
+          "authors": "Yuetao Chen / Peng Wang / Hong Xu"
+        },
+        {
+          "date": "2026-12-15",
+          "file": "literature_tracking_2026-12-15.html",
+          "id": "paper-bb618c4a1a",
+          "title": "为提供LLM推理服务的双层轨道数据中心的联合星座设计",
+          "original_title": "Joint Constellation Design for a Dual-Layer Orbital Data Center Providing LLM Inference Services",
+          "authors": "Hui-Cheol Yua / Minchan Songa / Byeong-Un Job / Jaemyung Ahn"
+        },
+        {
+          "date": "2026-12-15",
+          "file": "literature_tracking_2026-12-15.html",
+          "id": "paper-d05ea0e8d1",
+          "title": "用零件线性函数进行建模的优化技术",
+          "original_title": "Optimization Techniques for Modeling with Piecewise-Linear Functions",
+          "authors": "Péter Dobrovoczki / Tamás Kis"
+        },
+        {
+          "date": "2026-12-15",
+          "file": "literature_tracking_2026-12-15.html",
+          "id": "paper-4514179143",
+          "title": "在自主系统中的异步多代理共识的架构,验证和治理",
+          "original_title": "QuorumGuard: Architecture, Verification, and Governance for Asynchronous Multi-Agent Consensus in Autonomous Systems",
+          "authors": "Mohammed Kamran Syed / Anudeep Rentala / Somesh Rahul / Raghuram Malpe Pai / Krishna Suman Dara"
+        },
+        {
+          "date": "2026-12-15",
+          "file": "literature_tracking_2026-12-15.html",
+          "id": "paper-880b683a7f",
+          "title": "交通流量预测的动态融合大语言模型",
+          "original_title": "A Dynamic Fusion Large Language Model for Traffic Flow Prediction",
+          "authors": "Xue Qiu / Jianli Xiao"
+        },
+        {
+          "date": "2026-12-15",
+          "file": "literature_tracking_2026-12-15.html",
+          "id": "paper-cd686478a3",
+          "title": "减少公立学校招生的过效应:针对性干预的偏见分析",
+          "original_title": "Reducing the Filtering Effect in Public School Admissions: A Bias-Aware Analysis for Targeted Interventions",
+          "authors": "Yuri Faenza / Swati Gupta / Aapeli Vuorinen / Xuan Zhang"
+        },
+        {
+          "date": "2026-12-15",
+          "file": "literature_tracking_2026-12-15.html",
+          "id": "paper-87acf04cbd",
+          "title": "在使用工具的代理人群中适应性秘密协作的步骤分析:黑盒,跨主体方法",
+          "original_title": "Steganalysis of Adaptive Covert Collusion in Tool-Using Agent Populations: A Black-Box, Cross-Principal Approach",
+          "authors": "Mohamed Chahine Ghanem"
+        },
+        {
+          "date": "2026-12-15",
+          "file": "literature_tracking_2026-12-15.html",
+          "id": "paper-151b441155",
+          "title": "隐藏平衡:为什么强制性人工智能披露失败以及如何重新设计",
+          "original_title": "The Concealment Equilibrium: Why Mandatory AI Disclosure Fails and How to Redesign It",
+          "authors": "Ze Hong"
+        },
+        {
+          "date": "2026-12-15",
+          "file": "literature_tracking_2026-12-15.html",
+          "id": "paper-6504539e2f",
+          "title": "NNbench:对白盒解释性系统进行基准分析",
+          "original_title": "NNbench: Benchmarking White-Box Interpretability Systems",
+          "authors": "Zikai Wang / Jaden Fried Fiotto-Kaufman / Adam Belfki / Gabriele Sarti / Emma Bortz / Cheng Tan / David Bau"
+        }
+      ]
+    },
+    {
       "date": "2026-12-14",
       "window": "2026-12-13 至 2026-12-14（Asia/Shanghai）",
       "file": "literature_tracking_2026-12-14.html",
