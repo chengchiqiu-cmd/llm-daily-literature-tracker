@@ -1,6 +1,108 @@
 {
   "reports": [
     {
+      "date": "2026-12-16",
+      "window": "2026-12-15 至 2026-12-16（Asia/Shanghai）",
+      "file": "literature_tracking_2026-12-16.html",
+      "total": 10,
+      "sources": {
+        "OpenAlex": 5,
+        "SSRN/Crossref": 2,
+        "arXiv": 4
+      },
+      "types": {
+        "LLM 推理排队与调度": 4,
+        "优先权、SLO 与差异化服务": 2,
+        "容量、云资源与服务运营": 2,
+        "平台经济、市场设计与竞争": 2
+      },
+      "statuses": {
+        "直接 LLM 服务研究": 10
+      },
+      "papers": [
+        {
+          "date": "2026-12-16",
+          "file": "literature_tracking_2026-12-16.html",
+          "id": "paper-52c1561271",
+          "title": "在统一内存平台上制定截止日期和新鲜度知情的LLM计划",
+          "original_title": "EdgePace: Deadline- and Freshness-Aware LLM Scheduling on Unified-Memory Platforms",
+          "authors": "Teng Mei / Chengxuan Pei / Weijun Wang / Yibo Huang / Jie Wu / Marco Canini / Yunming Xiao"
+        },
+        {
+          "date": "2026-12-16",
+          "file": "literature_tracking_2026-12-16.html",
+          "id": "paper-5ef835cfde",
+          "title": "关键字: 关键字: 关键字: 关键字: 关键字: 关键字: 关键字: 关键字: 关键字: 关键字: 关键字: 关键字: 关键字: 关键字: 关键字: 关键字: 关键字: 关键字: 关键字: 关键字: 关键字: 关键字: 关键字: 关键字: 关键字: 关键字: 关键字: 关键字: 关键字: 关键字: 关键字: 关键字: 关键字: 关键字: 关键字: 关键字: 关键字: 关键字: 关键字: 关键字: 关键字:",
+          "original_title": "PACE: PCIe Arbitration for Co-located GPU Execution",
+          "authors": "Aditya K. Kamath / Arvind Krishnamurthy / Simon Peter"
+        },
+        {
+          "date": "2026-12-16",
+          "file": "literature_tracking_2026-12-16.html",
+          "id": "paper-a11ed5bfd6",
+          "title": "CAPE-MoE:对设备上语言模型的专家汇集",
+          "original_title": "CAPE-MoE: Context-Adaptive Pooling of Experts for On-Device Language Models",
+          "authors": "Dongsheng Xu / Boheng Chen / Shuai Cao / Yu You / Hanyu Hu / Libin Cen / Erdeji Sun / Yixuan Liao / Xiaoxin Chen"
+        },
+        {
+          "date": "2026-12-16",
+          "file": "literature_tracking_2026-12-16.html",
+          "id": "paper-d77fdbbae4",
+          "title": "大型语言模型辅助的适应性观测搜索灵活的地球观测卫星安排",
+          "original_title": "Large Language Model-Assisted Adaptive Heuristic Search for Agile Earth Observation Satellite Scheduling",
+          "authors": "He Wang / Yeye Liu / Ruijie Li / Xuemei Jiang / Junyu Wu / Lining Liu Zhuoqi Man / Tao Li / Yanjie Song"
+        },
+        {
+          "date": "2026-12-16",
+          "file": "literature_tracking_2026-12-16.html",
+          "id": "paper-4df384b7d0",
+          "title": "重新考虑KV缓存驱逐代理LLM服务",
+          "original_title": "Rethinking KV Cache Eviction for Agentic LLM Serving",
+          "authors": "Jiakun Fan / Han Meng / Yuxuan Xia / Hao Mark Chen / Dong Li / Dimitrios S. Nikolopoulos"
+        },
+        {
+          "date": "2026-12-16",
+          "file": "literature_tracking_2026-12-16.html",
+          "id": "paper-519eee5012",
+          "title": "通过KV页面所有权加速多代理服务",
+          "original_title": "CoKV: Accelerating Multi-Agent Serving with KV Page Ownership",
+          "authors": "Zezhou Wang / Chenxingyu Zhao / Xiangyu Gao / Arvind Krishnamurthy"
+        },
+        {
+          "date": "2026-12-16",
+          "file": "literature_tracking_2026-12-16.html",
+          "id": "paper-edf9ca6830",
+          "title": "转移:异性SDN中服务器辅助后服务连续性的实验数据,源代码和性能评估",
+          "original_title": "SHIFT: Experimental Data, Source Code and Performance Evaluation of Server-Assisted Post-Handover Service Continuity in Heterogeneous SDN",
+          "authors": "Sabih Khan Afridi"
+        },
+        {
+          "date": "2026-12-16",
+          "file": "literature_tracking_2026-12-16.html",
+          "id": "paper-9db64ef8e5",
+          "title": "缓存了解LLM路由器背后的争议泄漏",
+          "original_title": "Contention Leakage Behind Cache-Aware LLM Routers",
+          "authors": "Mahdi Alizadeh / Mohammadali Khodabandehlou / Amirmahdi Namjoo / Mengyuan Li / Bhaskar Krishnamachari / Ramesh Govindan"
+        },
+        {
+          "date": "2026-12-16",
+          "file": "literature_tracking_2026-12-16.html",
+          "id": "paper-bcd57d7282",
+          "title": "生产人工智能的分布效果",
+          "original_title": "Distributional Effect of Generative AI",
+          "authors": "Hyejin Park"
+        },
+        {
+          "date": "2026-12-16",
+          "file": "literature_tracking_2026-12-16.html",
+          "id": "paper-563cba31ab",
+          "title": "管理竞争的人工智能能力:平台竞争和技术独占性",
+          "original_title": "Governing Contested AI Capabilities: Platform Competition and Technology Exclusivity",
+          "authors": "Xin Weng / Oliver R. Wei / Tingliang Huang"
+        }
+      ]
+    },
+    {
       "date": "2026-12-15",
       "window": "2026-12-14 至 2026-12-15（Asia/Shanghai）",
       "file": "literature_tracking_2026-12-15.html",
