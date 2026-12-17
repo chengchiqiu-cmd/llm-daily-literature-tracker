@@ -1,6 +1,31 @@
 {
   "reports": [
     {
+      "date": "2026-12-17",
+      "window": "2026-12-16 至 2026-12-17（Asia/Shanghai）",
+      "file": "literature_tracking_2026-12-17.html",
+      "total": 1,
+      "sources": {
+        "SSRN/Crossref": 1
+      },
+      "types": {
+        "优先权、SLO 与差异化服务": 1
+      },
+      "statuses": {
+        "直接 LLM 服务研究": 1
+      },
+      "papers": [
+        {
+          "date": "2026-12-17",
+          "file": "literature_tracking_2026-12-17.html",
+          "id": "paper-4e0cdfff9a",
+          "title": "标记作为唯一的真理来源:在编码代理中可及时回忆和管理记忆进化的本地,模特无神论的MCP架构",
+          "original_title": "Markdown as Single Source of Truth: A Local, Model-Agnostic MCP Architecture for Timely Recall and Governed Memory Evolution in Coding Agents",
+          "authors": "Zhaowei Liu / Cheng Jiang"
+        }
+      ]
+    },
+    {
       "date": "2026-12-16",
       "window": "2026-12-15 至 2026-12-16（Asia/Shanghai）",
       "file": "literature_tracking_2026-12-16.html",
