@@ -1,6 +1,40 @@
 {
   "reports": [
     {
+      "date": "2026-12-18",
+      "window": "2026-12-17 至 2026-12-18（Asia/Shanghai）",
+      "file": "literature_tracking_2026-12-18.html",
+      "total": 2,
+      "sources": {
+        "SSRN/Crossref": 2
+      },
+      "types": {
+        "平台经济、市场设计与竞争": 1,
+        "LLM 推理排队与调度": 1
+      },
+      "statuses": {
+        "直接 LLM 服务研究": 2
+      },
+      "papers": [
+        {
+          "date": "2026-12-18",
+          "file": "literature_tracking_2026-12-18.html",
+          "id": "paper-90b03b3262",
+          "title": "创造性人工智能获取和人才选择不平等",
+          "original_title": "Generative AI Access and Inequality in Talent Selection",
+          "authors": "Cheng Li / Huangxing Mao / Wenke Wu"
+        },
+        {
+          "date": "2026-12-18",
+          "file": "literature_tracking_2026-12-18.html",
+          "id": "paper-7ed57c000a",
+          "title": "服务循环内部探测:连续批量LLM推理的激活探测",
+          "original_title": "Probing Inside the Serving Loop: Activation Probes for Continuously Batched LLM Inference",
+          "authors": "Alizishaan Khatri"
+        }
+      ]
+    },
+    {
       "date": "2026-12-17",
       "window": "2026-12-16 至 2026-12-17（Asia/Shanghai）",
       "file": "literature_tracking_2026-12-17.html",
