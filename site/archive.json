@@ -1,6 +1,41 @@
 {
   "reports": [
     {
+      "date": "2026-12-19",
+      "window": "2026-12-18 至 2026-12-19（Asia/Shanghai）",
+      "file": "literature_tracking_2026-12-19.html",
+      "total": 2,
+      "sources": {
+        "OpenAlex": 1,
+        "SSRN/Crossref": 1
+      },
+      "types": {
+        "平台经济、市场设计与竞争": 1,
+        "数据中心能源、碳与跨时段转移": 1
+      },
+      "statuses": {
+        "直接 LLM 服务研究": 2
+      },
+      "papers": [
+        {
+          "date": "2026-12-19",
+          "file": "literature_tracking_2026-12-19.html",
+          "id": "paper-f1d81fde71",
+          "title": "人类直觉和人工智能:跨学科假设生成架构不对称的实验作为人与人工智能认知合作的案例研究",
+          "original_title": "Human Intuition and Artificial Intelligence: An Experiment in Interdisciplinary Hypothesis Generation Architectural Asymmetry as a Case Study in Human-AI Cognitive Collaboration",
+          "authors": "Michael Gesser"
+        },
+        {
+          "date": "2026-12-19",
+          "file": "literature_tracking_2026-12-19.html",
+          "id": "paper-175d397aee",
+          "title": "在LLM时代中小型模型的作用是什么?:调查",
+          "original_title": "What Is the Role of Small Models in the LLM Era?: A Survey",
+          "authors": "Lihu Chen / Gael P. Varoquaux"
+        }
+      ]
+    },
+    {
       "date": "2026-12-18",
       "window": "2026-12-17 至 2026-12-18（Asia/Shanghai）",
       "file": "literature_tracking_2026-12-18.html",
