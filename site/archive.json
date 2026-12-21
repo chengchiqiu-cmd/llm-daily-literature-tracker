@@ -1,6 +1,16 @@
 {
   "reports": [
     {
+      "date": "2026-12-21",
+      "window": "2026-12-20 至 2026-12-21（Asia/Shanghai）",
+      "file": "literature_tracking_2026-12-21.html",
+      "total": 0,
+      "sources": {},
+      "types": {},
+      "statuses": {},
+      "papers": []
+    },
+    {
       "date": "2026-12-20",
       "window": "2026-12-19 至 2026-12-20（Asia/Shanghai）",
       "file": "literature_tracking_2026-12-20.html",
