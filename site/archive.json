@@ -1,6 +1,49 @@
 {
   "reports": [
     {
+      "date": "2026-12-22",
+      "window": "2026-12-21 至 2026-12-22（Asia/Shanghai）",
+      "file": "literature_tracking_2026-12-22.html",
+      "total": 3,
+      "sources": {
+        "SSRN/Crossref": 3
+      },
+      "types": {
+        "优先权、SLO 与差异化服务": 1,
+        "容量、云资源与服务运营": 1,
+        "Token 定价、订阅与额度套餐": 1
+      },
+      "statuses": {
+        "直接 LLM 服务研究": 3
+      },
+      "papers": [
+        {
+          "date": "2026-12-22",
+          "file": "literature_tracking_2026-12-22.html",
+          "id": "paper-5b6d1e2d55",
+          "title": "人工智能启用:加速组织人工智能转型的框架",
+          "original_title": "AI-Enable: A Framework for Accelerating Organizational AI Transformation",
+          "authors": "Konstantinos Tolanoudis / Kevin O'Sullivan / Jerome Zuercher"
+        },
+        {
+          "date": "2026-12-22",
+          "file": "literature_tracking_2026-12-22.html",
+          "id": "paper-5e743a39f6",
+          "title": "大型语言模型像人类一样做出决策吗?基于经典行为经济学实验的跨模型考试",
+          "original_title": "Do Large Language Models Make Decisions Like Humans? A Cross-Model Examination Based on Classic Behavioral Economics Experiments",
+          "authors": "Haoran Su / Ziteng Song"
+        },
+        {
+          "date": "2026-12-22",
+          "file": "literature_tracking_2026-12-22.html",
+          "id": "paper-f426f357c4",
+          "title": "人工智能分为:生成的人工智能,横层化工作场所治理和欧洲心理社会工作质量",
+          "original_title": "AI Splits into Tracks: Generative AI, Stratified Workplace Governance, and Psychosocial Job Quality in Europe",
+          "authors": "Zhen Long"
+        }
+      ]
+    },
+    {
       "date": "2026-12-21",
       "window": "2026-12-20 至 2026-12-21（Asia/Shanghai）",
       "file": "literature_tracking_2026-12-21.html",
