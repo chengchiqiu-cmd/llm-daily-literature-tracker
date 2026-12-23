@@ -1,6 +1,31 @@
 {
   "reports": [
     {
+      "date": "2026-12-23",
+      "window": "2026-12-22 至 2026-12-23（Asia/Shanghai）",
+      "file": "literature_tracking_2026-12-23.html",
+      "total": 1,
+      "sources": {
+        "OpenAlex": 1
+      },
+      "types": {
+        "数据中心能源、碳与跨时段转移": 1
+      },
+      "statuses": {
+        "直接 LLM 服务研究": 1
+      },
+      "papers": [
+        {
+          "date": "2026-12-23",
+          "file": "literature_tracking_2026-12-23.html",
+          "id": "paper-fde91f40c4",
+          "title": "识别残疾人日常活动",
+          "original_title": "Recognizing Daily Activities for People with Disabilities Using On-device Large Language Models",
+          "authors": "Abdullah Alsaleh / Faisal Mohammed Nafie"
+        }
+      ]
+    },
+    {
       "date": "2026-12-22",
       "window": "2026-12-21 至 2026-12-22（Asia/Shanghai）",
       "file": "literature_tracking_2026-12-22.html",
