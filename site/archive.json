@@ -1,6 +1,39 @@
 {
   "reports": [
     {
+      "date": "2026-12-25",
+      "window": "2026-12-24 至 2026-12-25（Asia/Shanghai）",
+      "file": "literature_tracking_2026-12-25.html",
+      "total": 2,
+      "sources": {
+        "SSRN/Crossref": 2
+      },
+      "types": {
+        "Token 定价、订阅与额度套餐": 2
+      },
+      "statuses": {
+        "直接 LLM 服务研究": 2
+      },
+      "papers": [
+        {
+          "date": "2026-12-25",
+          "file": "literature_tracking_2026-12-25.html",
+          "id": "paper-edd527f54c",
+          "title": "美国股市外汇风险定价:依赖制度的资产定价框架",
+          "original_title": "Pricing Foreign Exchange Risk in the U.S. Stock Market: A Regime-dependent Asset Pricing Framework",
+          "authors": "Tianyi Chen"
+        },
+        {
+          "date": "2026-12-25",
+          "file": "literature_tracking_2026-12-25.html",
+          "id": "paper-158356b466",
+          "title": "遗产队列幻想:生成人工智能,验证层侵蚀和知识边界长期减速",
+          "original_title": "The Legacy-Cohort Illusion: Generative AI, Validation-Layer Erosion, and the Long-Run Deceleration of the Knowledge Frontier",
+          "authors": "Zhen Long"
+        }
+      ]
+    },
+    {
       "date": "2026-12-24",
       "window": "2026-12-23 至 2026-12-24（Asia/Shanghai）",
       "file": "literature_tracking_2026-12-24.html",
