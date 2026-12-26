@@ -1,6 +1,31 @@
 {
   "reports": [
     {
+      "date": "2026-12-26",
+      "window": "2026-12-25 至 2026-12-26（Asia/Shanghai）",
+      "file": "literature_tracking_2026-12-26.html",
+      "total": 1,
+      "sources": {
+        "SSRN/Crossref": 1
+      },
+      "types": {
+        "容量、云资源与服务运营": 1
+      },
+      "statuses": {
+        "直接 LLM 服务研究": 1
+      },
+      "papers": [
+        {
+          "date": "2026-12-26",
+          "file": "literature_tracking_2026-12-26.html",
+          "id": "paper-cfeeba39d9",
+          "title": "人工智能基础设施中的控制迁移:关于运行时间标准化和运行时间抽象的概念研究 (字幕:NVIDIA NIM和加速器-Agnostic服务器架构的案例分析)",
+          "original_title": "Control Migration in AI Infrastructure: A Conceptual Study on Runtime Standardization and Runtime Abstraction (Subtitle: A Case Analysis of NVIDIA NIM and Accelerator-Agnostic Server Architecture)",
+          "authors": "Sungduck Lee"
+        }
+      ]
+    },
+    {
       "date": "2026-12-25",
       "window": "2026-12-24 至 2026-12-25（Asia/Shanghai）",
       "file": "literature_tracking_2026-12-25.html",
