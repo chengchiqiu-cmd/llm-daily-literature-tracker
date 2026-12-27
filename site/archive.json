@@ -1,6 +1,40 @@
 {
   "reports": [
     {
+      "date": "2026-12-27",
+      "window": "2026-12-26 至 2026-12-27（Asia/Shanghai）",
+      "file": "literature_tracking_2026-12-27.html",
+      "total": 2,
+      "sources": {
+        "SSRN/Crossref": 2
+      },
+      "types": {
+        "平台经济、市场设计与竞争": 1,
+        "Token 定价、订阅与额度套餐": 1
+      },
+      "statuses": {
+        "直接 LLM 服务研究": 2
+      },
+      "papers": [
+        {
+          "date": "2026-12-27",
+          "file": "literature_tracking_2026-12-27.html",
+          "id": "paper-e8218308b3",
+          "title": "从瓦拉西亚拍卖商传说到循环经济与人工智能对话关于箭头德布鲁模型的方法性死极以及克服它们的途径",
+          "original_title": "From the Myth of the Walrasian Auctioneer to the Circular Economy A Dialogue with AI on the Methodological Dead Ends of the Arrow-Debreu Model and Pathways to Overcoming them",
+          "authors": "Paata Leiashvily"
+        },
+        {
+          "date": "2026-12-27",
+          "file": "literature_tracking_2026-12-27.html",
+          "id": "paper-1375f3c427",
+          "title": "优化跨LLM窗口在多层置架构中的异性SaaS供应商",
+          "original_title": "Optimizing the Inter-LLM Window in Multilayer Cascading Architectures across Heterogeneous SaaS Providers",
+          "authors": "Fábio Lúcio Prado"
+        }
+      ]
+    },
+    {
       "date": "2026-12-26",
       "window": "2026-12-25 至 2026-12-26（Asia/Shanghai）",
       "file": "literature_tracking_2026-12-26.html",
