@@ -1,6 +1,40 @@
 {
   "reports": [
     {
+      "date": "2026-12-31",
+      "window": "2026-12-30 至 2026-12-31（Asia/Shanghai）",
+      "file": "literature_tracking_2026-12-31.html",
+      "total": 2,
+      "sources": {
+        "OpenAlex": 2
+      },
+      "types": {
+        "容量、云资源与服务运营": 1,
+        "LLM 推理排队与调度": 1
+      },
+      "statuses": {
+        "直接 LLM 服务研究": 2
+      },
+      "papers": [
+        {
+          "date": "2026-12-31",
+          "file": "literature_tracking_2026-12-31.html",
+          "id": "paper-16c02dfd02",
+          "title": "在资源有限的移动云环境中部署轻量级深度学习模型的无服务器弹性输入架构",
+          "original_title": "Serverless Elastic Inference Architecture for Deploying Lightweight Deep Learning Models in Resource Constrained Mobile Cloud Environments",
+          "authors": "T. Harikrishna / E. Shalini / Nikhil Govil / S Monika / Makineedi Raja Babu / Aanandha Saravanan Kumar"
+        },
+        {
+          "date": "2026-12-31",
+          "file": "literature_tracking_2026-12-31.html",
+          "id": "paper-945ab9aa03",
+          "title": "信息生态系统的发展:对数字智能赋权进行宏观探索分析",
+          "original_title": "The evolution of information ecosystems: a macro-exploratory analysis of digital intelligence empowerment",
+          "authors": "Di Zhang"
+        }
+      ]
+    },
+    {
       "date": "2026-12-30",
       "window": "2026-12-29 至 2026-12-30（Asia/Shanghai）",
       "file": "literature_tracking_2026-12-30.html",
