@@ -1,6 +1,57 @@
 {
   "reports": [
     {
+      "date": "2027-01-02",
+      "window": "2027-01-01 至 2027-01-02（Asia/Shanghai）",
+      "file": "literature_tracking_2027-01-02.html",
+      "total": 4,
+      "sources": {
+        "OpenAlex": 3,
+        "SSRN/Crossref": 1
+      },
+      "types": {
+        "优先权、SLO 与差异化服务": 2,
+        "LLM 推理排队与调度": 2
+      },
+      "statuses": {
+        "直接 LLM 服务研究": 4
+      },
+      "papers": [
+        {
+          "date": "2027-01-02",
+          "file": "literature_tracking_2027-01-02.html",
+          "id": "paper-25ea4eb2c8",
+          "title": "ET-Orbit:维持在轨道边缘的能量热动态下服务的LLM",
+          "original_title": "ET-Orbit: Sustaining LLM Serving under Energy-Thermal Dynamics on Orbital Edges",
+          "authors": "Tong Yin / Zhiqiang Zhao / Song Yang / Jiayu Pan / Fan Li / Carla Fabiana Chiasserini"
+        },
+        {
+          "date": "2027-01-02",
+          "file": "literature_tracking_2027-01-02.html",
+          "id": "paper-4d4cc194db",
+          "title": "通过LLM进行接的路径敏感种子优化",
+          "original_title": "Path Sensitive Seed Optimization for Fuzzing via LLMs",
+          "authors": "Mengqi Kang / Changyou Xing / Guomin Zhang / Lihua Song"
+        },
+        {
+          "date": "2027-01-02",
+          "file": "literature_tracking_2027-01-02.html",
+          "id": "paper-7277c60387",
+          "title": "检索增强一代研究的科学测量研究:转型人工智能范式的智能景观映射",
+          "original_title": "A scientometric study of retrieval-augmented generation research: Mapping the intellectual landscape of a transformative AI paradigm",
+          "authors": "Mahdi Shirdeli / Ali Shirdeli / Shahpour Alirezaee"
+        },
+        {
+          "date": "2027-01-02",
+          "file": "literature_tracking_2027-01-02.html",
+          "id": "paper-445790beef",
+          "title": "项目领导的未来:研究人工智能驱动决策对项目经理的角色和责任的影响",
+          "original_title": "The Future of Project Leadership: Investigating the Impact of AI-Driven Decision-Making on Project Manager Roles and Responsibilities",
+          "authors": "Loubana Naser Aldeen"
+        }
+      ]
+    },
+    {
       "date": "2027-01-01",
       "window": "2026-12-31 至 2027-01-01（Asia/Shanghai）",
       "file": "literature_tracking_2027-01-01.html",
